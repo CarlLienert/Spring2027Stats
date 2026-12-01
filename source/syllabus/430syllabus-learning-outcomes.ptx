@@ -1,0 +1,140 @@
+
+  <section xml:id="los"><title>Learning Outcomes</title>
+  <!--This version of the learning outcomes is for Math 121 and is GTPathways compliant.-->
+  <paragraphs xml:id="clos">
+    <title>Course Learning Outcomes</title>
+<ul> 
+  <li>
+    <p>
+      Students will learn the arithmetic of complex numbers in terms of their field prop-
+erties. Students will learn the geometry of complex numbers in terms of modulus
+and argument. Students’ main task at this level is to learn three representations of
+complex numbers:
+<ul>
+  <li>
+    <p>
+      an indivisible point z,
+    </p>
+  </li>
+  <li>
+    <p>
+      rectangular form <m> a + bi = \text{Re} z + i \text{Im} z </m>, and
+    </p>
+  </li>
+  <li>
+    <p>
+      polar form <m> re^{iθ} = |z|e^{i \text{arg}z} </m>,
+    </p>
+  </li>
+</ul>    and to know which type of arguments require (or lend themselves most readily to)
+which form. Students will compute powers and roots of complex numbers, developing
+both their algebraic and geometric intuition.
+    </p>
+  </li>
+
+  <li>
+    <p> Students will grapple with the “branch cut issue” that first arises with the definition
+of a single-valued argument and reappears with the definition of the principal value
+of the logarithm.
+    </p>
+  </li>
+
+  <li>
+    <p>
+      Functions of a complex variable. Students will interpret functions as mapping the
+complex plane to itself. They will determine images under various maps both graphically and using set-builder notation. They will learn limits and continuity in the
+complex plane.
+    </p>
+  </li>
+
+  <li>
+    <p>
+      Complex diﬀerentiation. Students will carefully explore the notion of analyticity.
+They will compute derivatives from the definition, they will show functions to be
+not diﬀerentiable or not analytic using the definition, and they will interpret the
+derivative geometrically. Students will prove the necessity and (“almost”) suﬃciency
+of the Cauchy-Riemann equations. Students will apply the Cauchy-Riemann equations
+to reach various conclusions, such as functions being constant on a domain. Specific
+analytic functions, whose properties students will study in detail, will be polynomials
+and rational functions, exponential, trigonometric, and hyperbolic functions, and the
+logarithmic function. Students will determine domains of analyticity for logarithmic
+and power functions, including “branch picking.”
+    </p>
+  </li>
+      
+  <li>
+    <p>
+      Complex integration. Students will parametrize contours and compute contour inte-
+grals. They will interpret the contour integral using parametrized curves and show its
+independence of (admissible) parametrization. Students will prove and apply a result
+on bounding contour integrals of bounded functions. Students will prove and apply
+every direction of the result that a continuous function in a domain has an antideriva-
+tive throughout the domain if and only if all its loop integrals in the domain vanish if
+and only if its integrals are path-independent throughout the domain. Students will
+construct counterexamples if a hypothesis is not met. Students will interpret contour
+integrals in terms of line integrals and use Green’s Theorem to prove Cauchy’s Integral
+Theorem, connecting the notion of analyticity to antiderivatives. They will use this
+theorem to simplify the computation of integrals. Students will prove Cauchy’s Integral Formula, and its generalized version, use it to prove that analytic functions have
+analytic derivatives, and apply it in the computation of contour integrals. Finally,
+students will prove Liouville’s Theorem in order to prove the Fundamental Theorem
+of Algebra.
+    </p>
+  </li>
+
+  <li>
+    <p>
+      Possible additional topics include the stereographic projection, series and residues,
+and conformal mapping.
+    </p>
+  </li>
+</ul>
+
+
+
+
+
+
+
+    
+      
+  </paragraphs>
+
+  <paragraphs xml:id="plos">
+    <title>Program Learning Outcomes</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Students will demonstrate competency in Algebra.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will demonstrate competency in Geometry.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will demonstrate competency in Calculus.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will produce and deliver effective written and oral presentations of mathematical material and ideas.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will apply algebraic, geometric, and computational methods in abstract settings.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will apply algebraic, geometric, and computational methods in applied settings.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+</section>
