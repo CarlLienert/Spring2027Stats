@@ -9,16 +9,14 @@
         <cell>Assignment Category</cell> <cell>Weight</cell>
       </row>
       <row>
-        <cell>Homework </cell> <cell>14%</cell>
+        <cell>Homework </cell> <cell>30%</cell>
+      </row>
+      
+      <row>
+        <cell>Three Midterm Exams</cell> <cell>15% each</cell>
       </row>
       <row>
-        <cell>Weekly Quizzes </cell> <cell>14%</cell>
-      </row>
-      <row>
-        <cell>Four Midterm Exams</cell> <cell>14% each</cell>
-      </row>
-      <row>
-        <cell>Cumulative Final Exam</cell> <cell>16%</cell>
+        <cell>Cumulative Final Exam</cell> <cell>25%</cell>
       </row>
     </tabular>
     <p>
@@ -70,27 +68,13 @@
   <paragraphs xml:id="webwork">
     <title>Homework</title>
     <p>
-     Homework will be assigned regularly.  I'll collect it the old fashioned way: paper and pencil. I won't use AI to grade your homework. In return I ask that you refrain from using AI to complete your homework.  I'm not interested in what AI can do, I'm interested in what you can do.   
+     Homework will be assigned regularly.  Some will be online homework via MyOpenMath, some will be collectd as knitted R markdown filees. Specific details will be on Canvas. 
+
     </p>
     
    
   </paragraphs>
-  <paragraphs xml:id="weekly-activities">
-    <title>Weekly Quizzes</title>
-    <p>
-      There will be at least one quiz each non-exam week.  These may be unannounced.  Questions on the quizzes will be similar to those on the homework.  If you can answer the homework questions, you will be able to answer the quiz questions. Keep in mind that no electronic devices are allowed during quizzes.
-
-    </p>
-
-    <p>
-      
-      
-      To account for missed quizzes due to unforseen circumstances, I will drop the lowest 2 scores at the end of the term.  No make-up quizzes.
-      
-    </p>
-    
-    
-  </paragraphs>
+  
 <!--
   <paragraphs xml:id="engagement">
     <title>Engagement</title>
@@ -103,35 +87,32 @@
   <paragraphs xml:id="midterm-exams">
     <title>Midterm Exams</title>
     <p>
-      There will be four midterm exams. These will be oral exams. 
+      There will be three midterm exams. These exams may be a mix of computer-based and paper-and-pencil based.
       <ul>
         <li>
           <p>
-            Friday, 29-January
+            Friday, 3-February
           </p>
         </li>
         <li>
           <p>
-            Friday, 19-February
+            Friday, 22-March (no early exams will be given)
           </p>
         </li>
         <li>
           <p>
-            Friday, 12-March
+            Friday, 16-April
+
           </p>
         </li>
-        <li>
-          <p>
-            Friday, 9-March
-          </p>
-        </li>
+       
       </ul>
     </p>
   </paragraphs>
   <paragraphs xml:id="final">
     <title>Cumulative Final Exam</title>
     <p>
-      Your cumulative final exam will be Wednesday, 28-April, from 12-2. 
+      Your cumulative final exam will be Tuesday, 27-April, from 9:45-11:45. 
     </p>
   </paragraphs>
 </section>

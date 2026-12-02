@@ -5,12 +5,12 @@
       <dl>
         <li><title>Course Title</title>
           <p>
-            Complex Variables
+            Engineering Statistics
           </p>
         </li>
         <li><title>Course Number</title>
           <p>
-            MATH 430
+            MATH 319
           </p>
         </li>
         <li><title>Credits</title>
@@ -21,7 +21,7 @@
         <li><title>Times and Rooms</title>
         <!--e.g.-->
         <p>
-           2:30-3:25, MWF EBH 40
+           1:25-2:20, MWF Jones 109
         </p>
     </li>
         <li><title>Instructor</title>
@@ -39,12 +39,15 @@
     <p>
       
       
-This course will cover topics in complex numbers, analytic functions. Other topics may include: elementary functions and associated mappings, integrals, series, residues and poles, and conformal mappings. 
+
+Description
+Finite sample spaces; conditional probability and Bayes Theorem, discrete and continuous random variables  and their funcitons; expected value, variance, and standard deviation; systematic study of the major discrete and continuous distributions; moment generating functions; hypothesis teting and estimation. 
     </p>
     <p>
       Prerequisites: 
 
-Student has completed any 3 of the following course(s): MATH 302 - Point-Set Topology, MATH 313 - Combinatorics, MATH 316 - Number Theory, MATH 342 - Modern College Geometry with grade greater than or equal to C- (Undergraduate Grading Scheme).
+Student has completed all of the following course(s): MATH 223 - Calculus III with grade greater than or equal to C- (Undergraduate Grading Scheme).
+
     </p>
   </paragraphs>
 
@@ -56,7 +59,7 @@ Student has completed any 3 of the following course(s): MATH 302 - Point-Set Top
   <paragraphs xml:id="course-materials">
     <title>Course Materials</title>
     <p>
-      Fundamentals of Complex Analysis with Applications to Engineering and Science, 3rd Edition, by E. B. Saff and A. D. Snider, Pearson. 
+      The text for this course is Probability, Statistics, and Data: A Fresh Approach using R by Speegle and Clair. This text is freely available online.
     </p>
   
   </paragraphs>
@@ -89,10 +92,10 @@ Student has completed any 3 of the following course(s): MATH 302 - Point-Set Top
   <paragraphs xml:id="tech">
     <title>Technology and Software Requirements</title>
     <p>
-      You will need to be able to access Canvas and the electronic resource listed above in Course Materials.  
+      You will need to be able to access Canvas, R, R-Studio, and the electronic resource listed above in Course Materials.  
     </p>
     
-    <p>No electronic devices will be allowed on Exams.  Keep this in mind as you study and do the homework.
+    <p>Portions of exams may be non-computer (or other electronic devices) based.  Keep this in mind as you study and do the homework.
     </p>
   </paragraphs>
 </section>

@@ -1,0 +1,72 @@
+
+  <section xml:id="los"><title>Learning Outcomes</title>
+  <!--This version of the learning outcomes is for Math 121 and is GTPathways compliant.-->
+  <paragraphs xml:id="clos">
+    <title>Course Learning Outcomes</title>
+<ul> 
+ <li>
+  <p>
+    Become comfortable analyzing and visualizing data using R and R-Studio.
+  </p>
+ </li>
+ <li>
+  <p>
+    Understand probability as likelihood of an event via simulation.
+  </p>
+ </li>
+ <li>
+  <p>
+    Understand statistics as estimation of probability based on samples.
+  </p>
+ </li>
+</ul>
+
+
+
+
+
+
+
+    
+      
+  </paragraphs>
+
+  <paragraphs xml:id="plos">
+    <title>Program Learning Outcomes</title>
+    <p>
+      <ul>
+        <li>
+          <p>
+            Students will demonstrate competency in Algebra.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will demonstrate competency in Geometry.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will demonstrate competency in Calculus.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will produce and deliver effective written and oral presentations of mathematical material and ideas.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will apply algebraic, geometric, and computational methods in abstract settings.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will apply algebraic, geometric, and computational methods in applied settings.
+          </p>
+        </li>
+      </ul>
+    </p>
+  </paragraphs>
+
+</section>
