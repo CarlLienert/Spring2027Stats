@@ -9,7 +9,7 @@
         <cell>Assignment Category</cell> <cell>Weight</cell>
       </row>
       <row>
-        <cell>Homework </cell> <cell>30%</cell>
+        <cell>Homework, Quizzes, In-class assignments </cell> <cell>30%</cell>
       </row>
       
       <row>
@@ -66,13 +66,16 @@
 
   
   <paragraphs xml:id="webwork">
-    <title>Homework</title>
+    <title>Homework, Quizzes, In-class assignments</title>
     <p>
-     Homework will be assigned regularly.  Some will be online homework via MyOpenMath, some will be collectd as knitted R markdown filees. Specific details will be on Canvas. 
-
+     Homework will be assigned regularly.  Some will be online homework via MyOpenMath, some will be collectd as rendered Quarto files. Specific details will be on Canvas.
     </p>
-    
-   
+    <p>
+     Quizzes will be given periodically.  They will typically be short, possbily at the beginning of class, and possibly unannounced.  
+    </p>
+    <p>
+     Most days will have in-class notes that are meant to be completed by you.  Some days I will collect these.
+    </p>
   </paragraphs>
   
 <!--
